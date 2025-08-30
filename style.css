@@ -1,0 +1,40 @@
+* {
+  /* outline: 1px solid red; */
+  user-select: none;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: "Manrope", sans-serif;
+  font-weight: bold;
+}
+
+.userProfile > * {
+  font-size: 0.8rem;
+}
+
+.patients > * {
+  font-size: 0.8rem;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #e3e4e6;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #072635;
+  border-radius: 1rem;
+}
+
+body::-webkit-scrollbar {
+  display: none;
+}
+
+.noscroll {
+  overflow: hidden;
+  height: 100vh;
+}
